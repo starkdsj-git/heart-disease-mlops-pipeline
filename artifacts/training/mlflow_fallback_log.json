@@ -1,0 +1,33 @@
+{
+  "reason": "The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-filestore` tool migrates your existing data losslessly. See https://mlflow.org/docs/latest/self-hosting/migrate-from-file-store for migration guidance. If the filesystem backend is required for your workflow, set `MLFLOW_ALLOW_FILE_STORE=true` to opt out of this exception.",
+  "results": {
+    "logistic_regression": {
+      "cv": {
+        "accuracy": 0.8309397163120567,
+        "precision": 0.8323003663003664,
+        "recall": 0.8056277056277057,
+        "roc_auc": 0.9020632700632703
+      },
+      "holdout": {
+        "accuracy": 0.85,
+        "precision": 0.8518518518518519,
+        "recall": 0.8214285714285714,
+        "roc_auc": 0.9386160714285714
+      }
+    },
+    "random_forest": {
+      "cv": {
+        "accuracy": 0.8227836879432624,
+        "precision": 0.8309896480331262,
+        "recall": 0.7874458874458874,
+        "roc_auc": 0.8994532134532136
+      },
+      "holdout": {
+        "accuracy": 0.85,
+        "precision": 0.8518518518518519,
+        "recall": 0.8214285714285714,
+        "roc_auc": 0.9441964285714286
+      }
+    }
+  }
+}

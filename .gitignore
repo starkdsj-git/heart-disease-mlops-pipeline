@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+mlruns/
+.docker-config/
+
+reports/report_page-*.png
+
+.env
+.env.*
+!.env.example

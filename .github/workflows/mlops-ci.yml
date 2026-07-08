@@ -1,0 +1,31 @@
+name: mlops-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-train:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Run unit tests
+        run: pytest
+      - name: Run EDA and training
+        run: |
+          python scripts/eda.py
+          python scripts/train.py
+      - name: Upload model and metrics artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: heart-disease-artifacts
+          path: |
+            models/heart_disease_pipeline.pkl
+            artifacts/

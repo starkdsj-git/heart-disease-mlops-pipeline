@@ -1,0 +1,5 @@
+Dataset source: UCI Machine Learning Repository - Heart Disease dataset.
+
+For this assignment submission, the original UCI files are included under data/.
+If rebuilding manually, download heart+disease.zip from UCI, extract it into data/,
+and use data/processed.cleveland.data as the modelling file.
